@@ -38,7 +38,7 @@ export default function GreetingToast() {
             <h4 className="text-sm font-bold text-gray-900">Welcome to FOSSEE! 👋</h4>
             <p className="text-xs text-gray-500 mt-0.5">Explore our amazing tech workshops down below.</p>
           </div>
-          <button 
+          <button
             onClick={() => setIsVisible(false)}
             className="p-1.5 text-gray-400 hover:bg-gray-100 rounded-full transition-colors ml-2"
           >
