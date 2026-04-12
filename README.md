@@ -2,6 +2,13 @@
 
 A modern, high-performance, and accessible workshop booking interface built with React and Tailwind CSS. This project is a redesign of the original [FOSSEE Workshop Booking](https://github.com/FOSSEE/workshop_booking) interface, focusing on mobile-first user experience and modern design principles.
 
+## 🎯 Core Objectives
+
+- **Improve readability and navigation on small screens.**
+- **Enhance visual hierarchy and user flow.**
+- **Maintain fast load times and accessibility.**
+
+
 ## 🚀 Features
 
 - **Mobile-First Design**: Optimized for students accessing the platform primarily via mobile devices.
@@ -79,8 +86,8 @@ While the application is fully functional and optimized for user experience, som
 
 1. **Clone the repository**:
    ```bash
-   git clone <your-repo-link>
-   cd workshop-booking-redesign
+   git clone https://github.com/MahammadNadiya/python-UI-UX-enhancement.git
+   cd python-UI-UX-enhancement
    ```
 
 2. **Install dependencies**:
@@ -88,18 +95,13 @@ While the application is fully functional and optimized for user experience, som
    npm install
    ```
 
-3. **Start the API Backend**:
+3. **Start the Application (Frontend & Backend simultaneously)**:
    ```bash
-   npm run server
+   npm run dev:all
    ```
-   *(The server will start on port 3001 and handle booking endpoints).*
+   *(The Vite frontend will be available at `http://localhost:3000`, and the Express API server will run on port 3001).*
 
-4. **Run the Front-end Dev Server**:
-   ```bash
-   npm run dev
-   ```
-
-5. **Build for production**:
+4. **Build for production**:
    ```bash
    npm run build
    ```
